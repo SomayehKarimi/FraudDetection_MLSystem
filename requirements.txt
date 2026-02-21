@@ -1,0 +1,7 @@
+pandas
+scikit-learn
+xgboost
+pydantic>=2.0
+fastapi
+uvicorn
+pytest
